@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local tooling
+.claude/
+node_modules/
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.p8
+*.key
