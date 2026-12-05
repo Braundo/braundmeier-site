@@ -50,7 +50,7 @@ h1 .row:nth-child(1){font-weight:400}
 h1 .row:nth-child(1) .ch{color:rgba(238,241,246,.3)}
 
 .certs{display:flex;flex-direction:column;gap:14px}
-.rail{--n:13;--g:clamp(6px,.9vw,14px);position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--g);
+.rail{--n:14;--g:clamp(6px,.9vw,14px);position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--g);
   padding:clamp(10px,1.4vw,18px);border:1px solid var(--line);border-radius:22px;
   background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);width:min(100%,max(1240px,62vw))}
@@ -121,7 +121,7 @@ h1.typing .ch{filter:none;transform:none;transition:opacity .1s linear}
 @media (max-height:520px) and (orientation:landscape){
   h1{font-size:clamp(34px,20vh,200px)}
   .stage{gap:14px;padding:10px 0}
-  .rail{--n:13;padding:8px;border-radius:16px}
+  .rail{--n:14;padding:8px;border-radius:16px}
 }
 @media (max-width:340px){ .rail{--g:4px;padding:8px} nav{gap:12px} }
 @media (prefers-reduced-motion:reduce){
@@ -184,6 +184,7 @@ const CERTS = [
  ["CKA","cka","Certified Kubernetes Administrator","cka","https://www.credly.com/badges/cc5e7ffa-b662-4de2-8e63-8f06e2098bc1/public_url"],
  ["KCSA","kcsa","Kubernetes & Cloud Native Security Associate","kcsa","https://www.credly.com/badges/59a4a303-bc31-41c6-bc9f-fbc2da719f39/public_url"],
  ["KCNA","kcna","Kubernetes & Cloud Native Associate","kcna","https://www.credly.com/badges/e21d80a7-b787-4731-b731-b8cff94f7815/public_url"],
+ ["CLOUDOPS","cloudops","AWS Certified CloudOps Engineer – Associate","cloudops","https://www.credly.com/badges/55b0a509-3684-417c-855b-733b3d2e2eec"],
  ["CAPA","capa","Certified Argo Project Associate","capa","https://www.credly.com/badges/9ed2a14b-4dc7-4ce2-9890-9ee07f2bdf7f/public_url"],
  ["CGOA","cgoa","Certified GitOps Associate","cgoa","https://www.credly.com/badges/9d600372-f703-4368-9185-91a103699988"],
  ["LFS256","lfs256","DevOps and Workflow Management with Argo","lfs256","https://www.credly.com/badges/6a7c2696-1b68-48fd-a535-f92f33d2807a"],
