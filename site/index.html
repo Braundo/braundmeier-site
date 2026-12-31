@@ -8,6 +8,9 @@
   <meta name="theme-color" content="#f7f6f2">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://www.braundmeier.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
   <meta property="og:title" content="Aaron Braundmeier">
   <meta property="og:description" content="Platform engineering, cloud infrastructure, and security.">
   <meta property="og:type" content="website">
@@ -34,7 +37,7 @@
       margin: 0;
       background: var(--paper);
       color: var(--ink);
-      font: 16px/1.65 Inter, "D-DIN", Ubuntu, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font: 16px/1.65 Ubuntu, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -143,6 +146,12 @@
       transition: color .16s ease;
     }
 
+    .disclaimer {
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
     @media (max-width: 820px) {
       .hero { padding-top: 72px; }
     }
@@ -242,6 +251,7 @@
       <a href="assets/aaron_braundmeier_resume.pdf" target="_blank" rel="noopener">Resume</a>
       <a href="https://www.k8s.guide" target="_blank" rel="noopener">k8s.guide</a>
     </nav>
+    <p class="disclaimer">Opinions expressed here are my own.</p>
   </footer>
 </body>
 </html>
